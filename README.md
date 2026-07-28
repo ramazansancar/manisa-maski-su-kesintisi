@@ -4,13 +4,15 @@ Automated scraper for water outage information from Manisa Water and Sewerage Ad
 
 ## Data Source
 
-**Official Website:** [https://www.manisasu.gov.tr/su_kesintileri](https://www.manisasu.gov.tr/su_kesintileri)
+**Official Website:** [https://www.manisasu.gov.tr/su-kesintileri](https://www.manisasu.gov.tr/su-kesintileri)
 
-The scraper extracts water outage information published by MASKI and stores it in a structured JSON format.
+**API Endpoint:** `https://service.manisasu.gov.tr/api/web/water-interruptions`
+
+Data is fetched directly from the official MASKI JSON API and stored in a structured format.
 
 ## Data File
 
-The scraped data is stored in **`data.json`** file with the following structure:
+The fetched data is stored in **`data.json`** file with the following structure:
 
 ```json
 {
@@ -22,7 +24,17 @@ The scraped data is stored in **`data.json`** file with the following structure:
       "neighborhoods": ["ATATÜRK", "CUMHURİYET"],
       "description": "Arıza Giderme Çalışması",
       "start": "10.01.2026 10:10",
-      "end": "10.01.2026 12:34"
+      "end": "10.01.2026 12:34",
+      "indefinite": false
+    },
+    {
+      "city": "Manisa",
+      "district": "AKHİSAR",
+      "neighborhoods": ["EFENDİ"],
+      "description": "ANA ŞEBEKE ARIZASI",
+      "start": "28.07.2026 15:31",
+      "end": null,
+      "indefinite": true
     }
   ]
 }
@@ -35,7 +47,8 @@ The scraped data is stored in **`data.json`** file with the following structure:
 - **neighborhoods**: Array of affected neighborhood names
 - **description**: Reason for the outage
 - **start**: Start date and time (DD.MM.YYYY HH:MM format)
-- **end**: End date and time (DD.MM.YYYY HH:MM format)
+- **end**: End date and time (DD.MM.YYYY HH:MM format), `null` if indefinite
+- **indefinite**: `true` if no end time is scheduled
 
 ## Update Frequency
 
@@ -50,7 +63,6 @@ The scraper runs automatically **every hour** via GitHub Actions workflow.
 ### Requirements
 
 - Python 3.10+
-- Chrome/Chromium browser (for Selenium)
 
 ### Setup
 
@@ -61,7 +73,7 @@ git clone https://github.com/ramazansancar/manisa-maski-su-kesintisi.git
 cd manisa-maski-su-kesintisi
 ```
 
-1. Install dependencies:
+2. Install dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -69,9 +81,7 @@ pip install -r requirements.txt
 
 ### Dependencies
 
-- `selenium==4.27.1` - Web scraping automation
-- `beautifulsoup4==4.12.3` - HTML parsing
-- `webdriver-manager==4.0.2` - Automatic ChromeDriver management
+- `requests==2.32.3` - HTTP client for API calls
 
 ## Usage
 
@@ -98,19 +108,22 @@ The repository is configured with GitHub Actions to automatically:
 
 ## Technical Details
 
-### Scraper Functions
+### How It Works
 
-- **`get_outages()`**: Main function that scrapes the website and returns parsed data
-- **`parse_location(text)`**: Parses district and neighborhood information
-- **`parse_dates(text)`**: Parses start and end datetime information
+The scraper calls the official MASKI REST API directly and maps the response fields to the output schema:
 
-### Browser Configuration
+| API Field | Output Field | Notes |
+|---|---|---|
+| `ILCE` | `district` | District name |
+| `MAHALLE_ADI` | `neighborhoods` | Split by comma into array |
+| `MESAJ` | `description` | Reason for outage |
+| `BASLANGIC` | `start` | Start datetime |
+| `BITIS` | `end` | End datetime, `null` if "BELİRSİZ" |
+| `SURESIZ` | `indefinite` | `true` when value is `"1"` |
 
-The scraper runs in headless mode with optimized settings:
+### Functions
 
-- Headless Chrome
-- Images disabled for faster loading
-- GPU acceleration disabled
+- **`get_outages()`**: Fetches the API and returns parsed outage list
 
 ## Contributing
 
