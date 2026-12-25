@@ -1,17 +1,4 @@
 {
-  "count": 1,
-  "data": [
-    {
-      "city": "Manisa",
-      "district": "YUNUSEMRE",
-      "neighborhoods": [
-        "FATİH",
-        "HAFSA SULTAN"
-      ],
-      "description": "ANA BORU BİRLEŞİMİ",
-      "start": "25.12.2026 11:17",
-      "end": null,
-      "indefinite": true
-    }
-  ]
+  "count": 0,
+  "data": []
 }
