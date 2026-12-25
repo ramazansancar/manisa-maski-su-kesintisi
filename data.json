@@ -1,66 +1,15 @@
 {
-  "count": 5,
+  "count": 1,
   "data": [
     {
       "city": "Manisa",
       "district": "YUNUSEMRE",
       "neighborhoods": [
-        "MURADİYE"
+        "FATİH",
+        "HAFSA SULTAN"
       ],
       "description": "ANA BORU BİRLEŞİMİ",
-      "start": "28.07.2026 16:25",
-      "end": null,
-      "indefinite": true
-    },
-    {
-      "city": "Manisa",
-      "district": "KÖPRÜBAŞI",
-      "neighborhoods": [
-        "GÜLPINAR"
-      ],
-      "description": "POMPA ARIZASI",
-      "start": "28.07.2026 16:08",
-      "end": null,
-      "indefinite": true
-    },
-    {
-      "city": "Manisa",
-      "district": "SOMA",
-      "neighborhoods": [
-        "İSTASYON"
-      ],
-      "description": "DOĞALGAZ KAZISI",
-      "start": "28.07.2026 15:53",
-      "end": null,
-      "indefinite": true
-    },
-    {
-      "city": "Manisa",
-      "district": "ALAŞEHİR",
-      "neighborhoods": [
-        "BEŞEYLÜL",
-        "ESEN TEPE",
-        "ILICA",
-        "MENDERES",
-        "SAKARYA",
-        "SARISU",
-        "SOĞUKSU",
-        "YENİ",
-        "ŞEYH SİNAN"
-      ],
-      "description": "ANA ŞEBEKE ARIZASI",
-      "start": "28.07.2026 15:33",
-      "end": "28.07.2026 18:35",
-      "indefinite": false
-    },
-    {
-      "city": "Manisa",
-      "district": "AKHİSAR",
-      "neighborhoods": [
-        "EFENDİ"
-      ],
-      "description": "ANA ŞEBEKE ARIZASI",
-      "start": "28.07.2026 15:31",
+      "start": "25.12.2026 11:17",
       "end": null,
       "indefinite": true
     }
