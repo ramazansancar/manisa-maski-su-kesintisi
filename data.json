@@ -1,4 +1,16 @@
 {
-  "count": 0,
-  "data": []
+  "count": 1,
+  "data": [
+    {
+      "city": "Manisa",
+      "district": "YUNUSEMRE",
+      "neighborhoods": [
+        "KARAALİ"
+      ],
+      "description": "ANA ŞEBEKE ARIZASI",
+      "start": "26.12.2026 10:29",
+      "end": null,
+      "indefinite": true
+    }
+  ]
 }
