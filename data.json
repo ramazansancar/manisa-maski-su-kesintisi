@@ -1,16 +1,4 @@
 {
-  "count": 1,
-  "data": [
-    {
-      "city": "Manisa",
-      "district": "SOMA",
-      "neighborhoods": [
-        "İSTASYON"
-      ],
-      "description": "ANA ŞEBEKE ARIZASI",
-      "start": "26.12.2026 12:40",
-      "end": null,
-      "indefinite": true
-    }
-  ]
+  "count": 0,
+  "data": []
 }
