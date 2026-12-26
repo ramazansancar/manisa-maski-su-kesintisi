@@ -3,12 +3,12 @@
   "data": [
     {
       "city": "Manisa",
-      "district": "YUNUSEMRE",
+      "district": "SOMA",
       "neighborhoods": [
-        "KARAALİ"
+        "İSTASYON"
       ],
       "description": "ANA ŞEBEKE ARIZASI",
-      "start": "26.12.2026 10:29",
+      "start": "26.12.2026 12:40",
       "end": null,
       "indefinite": true
     }
