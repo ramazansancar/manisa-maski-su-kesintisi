@@ -1,27 +1,4 @@
 {
-  "count": 2,
-  "data": [
-    {
-      "city": "Manisa",
-      "district": "YUNUSEMRE",
-      "neighborhoods": [
-        "MURADİYE"
-      ],
-      "description": "ANA BORU BİRLEŞİMİ",
-      "start": "28.12.2026 11:09",
-      "end": null,
-      "indefinite": true
-    },
-    {
-      "city": "Manisa",
-      "district": "TURGUTLU",
-      "neighborhoods": [
-        "YILMAZLAR"
-      ],
-      "description": "ANA ŞEBEKE ARIZASI",
-      "start": "28.12.2026 11:02",
-      "end": null,
-      "indefinite": true
-    }
-  ]
+  "count": 0,
+  "data": []
 }
