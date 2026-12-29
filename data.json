@@ -1,4 +1,86 @@
 {
-  "count": 0,
-  "data": []
+  "count": 7,
+  "data": [
+    {
+      "city": "Manisa",
+      "district": "SARUHANLI",
+      "neighborhoods": [
+        "ATATÜRK",
+        "CENGİZ TOPEL",
+        "CUMHURİYET",
+        "İSTASYON",
+        "SARUHAN"
+      ],
+      "description": "ANA ŞEBEKE ARIZASI",
+      "start": "29.12.2026 12:30",
+      "end": "29.12.2026 16:30",
+      "indefinite": false
+    },
+    {
+      "city": "Manisa",
+      "district": "KIRKAĞAÇ",
+      "neighborhoods": [
+        "HIDIRAĞA"
+      ],
+      "description": "POMPA ARIZASI",
+      "start": "29.12.2026 11:47",
+      "end": "29.12.2026 14:47",
+      "indefinite": false
+    },
+    {
+      "city": "Manisa",
+      "district": "TURGUTLU",
+      "neighborhoods": [
+        "ÖZYURT"
+      ],
+      "description": "ANA ŞEBEKE ARIZASI",
+      "start": "29.12.2026 11:14",
+      "end": null,
+      "indefinite": true
+    },
+    {
+      "city": "Manisa",
+      "district": "SOMA",
+      "neighborhoods": [
+        "İSTASYON"
+      ],
+      "description": "DOĞALGAZ KAZISI",
+      "start": "29.12.2026 11:14",
+      "end": null,
+      "indefinite": true
+    },
+    {
+      "city": "Manisa",
+      "district": "SOMA",
+      "neighborhoods": [
+        "YAĞCILI"
+      ],
+      "description": "ANA ŞEBEKE ARIZASI",
+      "start": "29.12.2026 09:27",
+      "end": null,
+      "indefinite": true
+    },
+    {
+      "city": "Manisa",
+      "district": "AKHİSAR",
+      "neighborhoods": [
+        "RAHMİYE"
+      ],
+      "description": "DEPO BAKIMI VE ONARIMI",
+      "start": "29.12.2026 09:23",
+      "end": null,
+      "indefinite": true
+    },
+    {
+      "city": "Manisa",
+      "district": "KÖPRÜBAŞI",
+      "neighborhoods": [
+        "TEMREK"
+      ],
+      "description": "ANA ŞEBEKE ARIZASI",
+      "start": "29.12.2026 09:01",
+      "end": null,
+      "indefinite": true
+    }
+  ]
 }
