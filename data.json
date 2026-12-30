@@ -1,38 +1,4 @@
 {
-  "count": 3,
-  "data": [
-    {
-      "city": "Manisa",
-      "district": "YUNUSEMRE",
-      "neighborhoods": [
-        "AKGEDİK"
-      ],
-      "description": "ANA ŞEBEKE ARIZASI",
-      "start": "30.12.2026 14:50",
-      "end": null,
-      "indefinite": true
-    },
-    {
-      "city": "Manisa",
-      "district": "YUNUSEMRE",
-      "neighborhoods": [
-        "GÜZELYURT"
-      ],
-      "description": "ANA ŞEBEKE ARIZASI",
-      "start": "30.12.2026 13:11",
-      "end": null,
-      "indefinite": true
-    },
-    {
-      "city": "Manisa",
-      "district": "ALAŞEHİR",
-      "neighborhoods": [
-        "ÇARIKKARALAR"
-      ],
-      "description": "DEPO BAKIMI VE ONARIMI",
-      "start": "30.12.2026 12:47",
-      "end": null,
-      "indefinite": true
-    }
-  ]
+  "count": 0,
+  "data": []
 }
