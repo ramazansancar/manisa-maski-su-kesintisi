@@ -1,25 +1,36 @@
 {
-  "count": 2,
+  "count": 3,
   "data": [
     {
       "city": "Manisa",
-      "district": "KÖPRÜBAŞI",
+      "district": "YUNUSEMRE",
       "neighborhoods": [
-        "KEMHALLI"
+        "AKGEDİK"
       ],
-      "description": "POMPA ARIZASI",
-      "start": "29.12.2026 17:07",
+      "description": "ANA ŞEBEKE ARIZASI",
+      "start": "30.12.2026 14:50",
       "end": null,
       "indefinite": true
     },
     {
       "city": "Manisa",
-      "district": "AKHİSAR",
+      "district": "YUNUSEMRE",
       "neighborhoods": [
-        "BALLICA"
+        "GÜZELYURT"
       ],
       "description": "ANA ŞEBEKE ARIZASI",
-      "start": "29.12.2026 16:37",
+      "start": "30.12.2026 13:11",
+      "end": null,
+      "indefinite": true
+    },
+    {
+      "city": "Manisa",
+      "district": "ALAŞEHİR",
+      "neighborhoods": [
+        "ÇARIKKARALAR"
+      ],
+      "description": "DEPO BAKIMI VE ONARIMI",
+      "start": "30.12.2026 12:47",
       "end": null,
       "indefinite": true
     }
