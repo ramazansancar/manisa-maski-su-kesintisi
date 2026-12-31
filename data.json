@@ -1,16 +1,4 @@
 {
-  "count": 1,
-  "data": [
-    {
-      "city": "Manisa",
-      "district": "ŞEHZADELER",
-      "neighborhoods": [
-        "TİLKİSÜLEYMANİYE"
-      ],
-      "description": "ELEKTRİK ARIZASI",
-      "start": "31.12.2026 18:00",
-      "end": null,
-      "indefinite": true
-    }
-  ]
+  "count": 0,
+  "data": []
 }
