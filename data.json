@@ -1,4 +1,16 @@
 {
-  "count": 0,
-  "data": []
+  "count": 1,
+  "data": [
+    {
+      "city": "Manisa",
+      "district": "AKHİSAR",
+      "neighborhoods": [
+        "HACI İSHAK"
+      ],
+      "description": "ANA ŞEBEKE ARIZASI",
+      "start": "31.12.2026 10:09",
+      "end": null,
+      "indefinite": true
+    }
+  ]
 }
