@@ -3,12 +3,12 @@
   "data": [
     {
       "city": "Manisa",
-      "district": "AKHİSAR",
+      "district": "ŞEHZADELER",
       "neighborhoods": [
-        "HACI İSHAK"
+        "TİLKİSÜLEYMANİYE"
       ],
-      "description": "ANA ŞEBEKE ARIZASI",
-      "start": "31.12.2026 10:09",
+      "description": "ELEKTRİK ARIZASI",
+      "start": "31.12.2026 18:00",
       "end": null,
       "indefinite": true
     }
