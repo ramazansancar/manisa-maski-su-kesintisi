@@ -3,14 +3,14 @@
   "data": [
     {
       "city": "Manisa",
-      "district": "TURGUTLU",
+      "district": "KULA",
       "neighborhoods": [
-        "MUSTAFA KEMAL"
+        "GÖKÇEÖREN"
       ],
       "description": "ANA ŞEBEKE ARIZASI",
-      "start": "01.01.2027 11:37",
-      "end": null,
-      "indefinite": true
+      "start": "02.01.2027 09:34",
+      "end": "02.01.2027 15:00",
+      "indefinite": false
     }
   ]
 }
